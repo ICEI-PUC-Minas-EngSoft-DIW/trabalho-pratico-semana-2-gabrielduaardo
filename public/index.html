@@ -1,11 +1,95 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Curriculum Vitae (CV)</title>
+  <link rel="stylesheet" href="style.css">
 </head>
+
+
 <body>
-    
+  <!-- Container principal que vai "abraçar" todo o currículo -->
+  <div class="container">
+
+    <!-- COLUNA ESQUERDA -->
+    <div class="left">
+
+      <!-- Foto de perfil (fica do lado esquerdo) -->
+      <!-- O caminho da imagem está dentro da pasta "assets/image/" -->
+      <img src="assets/image/gabriel.png" alt="Foto de Perfil">
+
+      <!-- Breve descrição pessoal -->
+      <p>
+        Me chamo Gabriel Eduardio de Oliveira Martins, tenho 22 anos e sou natural de Minas Gerais. <br>
+        Concluí o curso técnico em informática no SENAC. <br>
+        Atualmente, estou cursando Engenharia de Software na PUC-Minas.
+      </p>
+
+      <!-- Seção de habilidades -->
+      <h3>Habilidades</h3>
+      <!-- ul = lista não ordenada (com marcadores/bolinhas) -->
+      <ul>
+        <li>Estratégias de negócios</li>
+        <li>Administração de orçamento</li>
+        <li>Consolidação de equipe</li>
+        <li>Mentoria</li>
+        <li>Liderança</li>
+        <li>Produtividade</li>
+      </ul>
+
+      <!-- Seção de linguagens de programação -->
+      <h3>Linguagens</h3>
+      <ul>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>C</li>
+        <li>Java</li>
+      </ul>
+
+    </div> <!-- fim da coluna esquerda -->
+
+    <!-- COLUNA DIREITA -->
+    <div class="right">
+
+      <!-- Nome principal -->
+      <div class="nome">Gabriel Eduardo</div>
+      <!-- Título ou cargo principal -->
+      <div class="title">Tecnico em informática</div>
+
+      <div class="portfolio-btn">
+        <a href="#">Meu Portfólio</a>
+      </div>
+
+      <!-- Seção de experiência profissional -->
+      <div class="titulo-sessao">Experiência</div>
+      <div class="emprego">
+        <!-- Nome do cargo -->
+        <strong>Suporte Tecnico</strong><br>
+        <!-- Nome da empresa -->
+        <span>Empresa ProSaúde</span>
+        <!-- Lista de atividades realizadas -->
+        <ul>
+          <li>Manutenção e reparo de equipamentos</li>
+        </ul>
+      </div>
+
+      <!-- Seção de educação (formação) -->
+      <div class="titulo-sessao">Educação</div>
+      <div class="educacao">
+        <!-- Primeiro curso -->
+        <strong>Tecnico em Informática</strong><br>
+        <span>Senac Minas</span>
+        <br><br>
+        <!-- Segundo curso -->
+        <strong>Engenharia de Software</strong><br>
+        <span>PUC-Minas</span>
+      </div>
+
+    </div> <!-- fim da coluna direita -->
+
+  </div> <!-- fim do container principal -->
 </body>
+
 </html>

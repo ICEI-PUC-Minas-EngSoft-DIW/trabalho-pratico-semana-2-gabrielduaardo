@@ -1,0 +1,118 @@
+/* --- RESET BÁSICO --- */
+/* O * seleciona todos os elementos da página */
+* {
+  margin: 0;              /* Remove as margens padrão do navegador */
+  padding: 0;             /* Remove o espaçamento interno padrão */
+  box-sizing: border-box; /* Faz com que largura/altura incluam padding e borda */
+}
+
+/* --- ESTILO GERAL DO BODY (corpo do site) --- */
+body {
+  font-family: Arial, sans-serif; /* Define a fonte do texto */
+  margin: 0;                      /* Zera a margem */
+  padding: 0;                     /* Zera o espaçamento interno */
+  background: #f8f6f5;            /* Cor de fundo da página */
+}
+
+/* --- CONTAINER PRINCIPAL --- */
+.container {
+  display: flex;           /* Coloca os itens em linha (esquerda + direita) */
+  max-width: 900px;        /* Limita a largura máxima do currículo */
+  margin: 20px auto;       /* Centraliza o container na tela */
+  background: white;       /* Fundo branco para destacar */
+  border: 1px solid #ccc;  /* Uma borda cinza clara ao redor */
+}
+
+/* --- COLUNA DA ESQUERDA --- */
+.left {
+  width: 35%;              /* Coluna menor (35% da largura total) */
+  background: #f2ecea;     /* Cor de fundo diferente */
+  padding: 20px;           /* Espaçamento interno */
+}
+
+/* --- COLUNA DA DIREITA --- */
+.right {
+  width: 65%;              /* Coluna maior (65% da largura total) */
+  padding: 20px;           /* Espaçamento interno */
+}
+
+/* Botão de portfólio */
+.portfolio-btn {
+  text-align: left;   /* Centraliza o botão */
+  margin: 20px 0;       /* Espaço em cima e embaixo */
+}
+
+.portfolio-btn a {
+  display: inline-block;     /* Faz o link parecer um botão */
+  padding: 10px 20px;        /* Espaço interno */
+  background: #5355;       /* Azul padrão */
+  color: white;              /* Texto branco */
+  font-size: 16px;           /* Tamanho do texto */
+  text-decoration: none;     /* Remove sublinhado */
+  border-radius: 5px;        /* Bordas arredondadas */
+}
+
+/* Quando passar o mouse */
+.portfolio-btn a:hover {
+  background: #555;   /* Azul mais escuro */
+}
+
+
+/* --- IMAGEM DO PERFIL --- */
+.left img {
+  width: 100%;             /* Faz a imagem ocupar toda a largura da coluna */
+  border-radius: 5px;      /* Deixa cantos arredondados */
+  margin-bottom: 15px;     /* Espaço abaixo da imagem */
+}
+
+/* --- TÍTULOS DAS SEÇÕES (Habilidades, Educação, etc.) --- */
+h3 {
+  margin-top: 20px;        /* Espaço antes do título */
+  margin-bottom: 10px;     /* Espaço depois do título */
+  font-size: 16px;         /* Tamanho da fonte */
+  border-bottom: 1px solid #ccc; /* Linha abaixo do título */
+}
+
+/* --- LISTAS (sem bolinhas) --- */
+ul {
+  list-style: none;        /* Remove os marcadores (bolinhas) */
+  padding-left: 0;         /* Remove recuo da lista */
+}
+
+ul li {
+  margin-bottom: 5px;      /* Espaço entre os itens da lista */
+  font-size: 14px;         /* Tamanho do texto da lista */
+}
+
+/* --- NOME PRINCIPAL --- */
+.nome {
+  font-size: 24px;         /* Texto maior */
+  font-weight: bold;       /* Deixa em negrito */
+}
+
+/* --- CARGO (embaixo do nome) --- */
+.title {
+  color: #555;             /* Cinza mais claro */
+  margin-bottom: 20px;     /* Espaço abaixo do cargo */
+}
+
+/* --- TÍTULO DE SEÇÃO (Experiência, Educação) --- */
+.titulo-sessao {
+  font-weight: bold;       /* Negrito */
+  margin-top: 25px;        /* Espaço antes */
+  margin-bottom: 10px;     /* Espaço depois */
+  font-size: 18px;         /* Tamanho da fonte */
+}
+
+/* --- BLOCO DE EXPERIÊNCIA E EDUCAÇÃO --- */
+.emprego,
+.educacao {
+  margin-bottom: 15px;     /* Espaço entre cada experiência/curso */
+}
+
+/* --- SUBTEXTO DAS EXPERIÊNCIAS E EDUCAÇÃO --- */
+.emprego span,
+.educacao span {
+  font-size: 13px;         /* Fonte um pouco menor */
+  color: #555;             /* Cinza mais claro */
+}

@@ -1,9 +1,10 @@
 # template-diw-20251-semana-02
 
 ## Informações Gerais
-- Nome: 
-- Matricula:
+- Nome: Gabriel Eduardo de Oliveira Martins
+- Matricula: 900323
 
 ## Print da tela da página criada (Curriculum Vitae)
 
-`<Coloque aqui o print da tela de inspeção do seu navegador>`
+![Curriculum Vitae](public/assets/image/image.png)
+
